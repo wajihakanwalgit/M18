@@ -1,0 +1,104 @@
+ Machine Learning
+
+ 1. Introduction
+
+Machine Learning (ML) is a branch of Artificial Intelligence (AI) that focuses on enabling computers to learn from data and improve their performance without being explicitly programmed. Instead of following fixed rules, machine learning systems identify patterns in data and make predictions or decisions based on those patterns. ML is widely used in modern technology, including smartphones, websites, healthcare systems, and business applications.
+
+
+
+ 2. What is Machine Learning?
+
+Machine Learning is the process by which a computer algorithm learns from historical data, identifies relationships within that data, and uses the learned information to make accurate predictions or decisions on new data. The more data the system is trained on, the better its performance becomes over time.
+
+Example:
+
+* Email spam detection systems learn from previous emails to classify new emails as spam or not spam.
+
+
+
+3. Types of Machine Learning
+
+ 3.1 Supervised Learning
+
+In supervised learning, the model is trained using labeled data. This means that both input data and correct output are provided during training.
+
+Examples:
+
+* Predicting house prices
+* Student result prediction
+
+Common Algorithms:
+
+* Linear Regression
+* Decision Trees
+* Support Vector Machines (SVM)
+
+
+
+ 3.2 Unsupervised Learning
+
+Unsupervised learning uses unlabeled data. The system tries to find hidden patterns or groupings in the data.
+
+Examples:
+
+* Customer segmentation
+* Market basket analysis
+
+Common Algorithms:
+
+* K-Means Clustering
+* Hierarchical Clustering
+
+
+
+ 3.3 Reinforcement Learning
+
+Reinforcement learning is based on reward and punishment. The model learns by interacting with an environment and improves its actions based on feedback.
+
+Examples:
+
+* Game-playing AI
+* Robotics
+
+
+
+4. Applications of Machine Learning
+
+Machine learning is used in many real-world applications, such as:
+
+* Healthcare (disease prediction)
+* Banking (fraud detection)
+* Education (personalized learning systems)
+* Social Media (recommendation systems)
+* Transportation (self-driving cars)
+
+
+5. Advantages of Machine Learning
+
+* Automates decision-making processes
+* Improves accuracy over time
+* Handles large and complex datasets
+* Reduces human effort
+
+
+
+ 6. Disadvantages of Machine Learning
+
+* Requires large amounts of data
+* Can be expensive to implement
+* Results may be difficult to interpret
+* Risk of biased outcomes if data is biased
+
+
+
+ 7. Conclusion
+
+Machine Learning is a powerful and rapidly growing field that plays an important role in today’s technology-driven world. It helps machines learn from data and make intelligent decisions. With proper data and algorithms, machine learning can significantly improve efficiency and accuracy across various industries.
+
+
+
+ 8. References
+
+* Introduction to Machine Learning – Textbook
+* Online educational resources
+* Research articles on Artificial Intelligence
